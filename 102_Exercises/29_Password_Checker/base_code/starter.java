@@ -29,7 +29,27 @@ class starter {
 
 		/* ----------------------------------------------------------------------------------------- */
 		// Start here, use the array passwords
+        int one=0;
+        int two=0;
+        int three=0;
+        int none=0;
+        for(String pass : passwords){
+            if(pass.length()>=8){
+                one++;
+            }
+        
+            else if(pass.contains("!")||pass.contains("@")||pass.contains("#")||pass.contains("$")||pass.contains("%")||pass.contains("^")||pass.contains("&")||pass.contains("*")){
+                two++;
+            }
+            else{
+                none++;
+            }
+           if(pass.length()>=8&&(pass.contains("!")||pass.contains("@")||pass.contains("#")||pass.contains("$")||pass.contains("%")||pass.contains("^")||pass.contains("&")||pass.contains("*"))){
+                three++;
+            }
 
+        }
+         System.out.println(one+" "+two+" "+three+" "+none);
 		
 	}
 }
